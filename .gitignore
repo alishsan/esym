@@ -1,3 +1,4 @@
+# Leiningen build artifacts
 /target
 /classes
 /checkouts
@@ -9,5 +10,63 @@ pom.xml.asc
 /.lein-*
 /.nrepl-port
 /.prepl-port
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+.settings/
+
+# Transient calculation results and output files
+# JSON files (plot data, intermediate results, GA populations)
+*.json
+!package.json
+!package-lock.json
+
+# Data files (CSV, TSV, DAT)
+*.csv
+*.tsv
+*.dat
+*.txt
+!README.md
+!CHANGELOG.md
+!LICENSE
+
+# Plot and visualization outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+*.html
+!doc/**/*.html
+!doc/**/*.png
+!doc/**/*.svg
+
+# Log files
+*.log
+logs/
+
+# Results and output directories
+results/
+output/
+data/
+plots/
+figures/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+
+# OS files
 .hgignore
 .hg/
+Thumbs.db
